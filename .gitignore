@@ -1,0 +1,17 @@
+# Large data files (download separately)
+*.parquet
+yellow_tripdata_*.csv
+fhv_tripdata_*.csv
+fhv_data_*.csv
+yd_*.csv
+
+# Windows artifacts
+nul
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# API keys
+apikey*.txt
